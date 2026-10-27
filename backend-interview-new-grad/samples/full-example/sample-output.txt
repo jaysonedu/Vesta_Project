@@ -1,0 +1,65 @@
+After action 1 (createLoan loan1):
+  (no tasks)
+
+After action 2 (createBorrower borr1):
+  (no tasks)
+
+After action 3 (createBorrower borr2):
+  (no tasks)
+
+After action 4 (set loan1.loanAmount):
+  (no tasks)
+
+After action 5 (set loan1.loanType):
+  Require purchase price for purchase loans | loan1 | Open
+  Require property address for purchase loans | loan1 | Open
+
+After action 6 (set borr1.firstName):
+  Require purchase price for purchase loans | loan1 | Open
+  Require property address for purchase loans | loan1 | Open
+
+After action 7 (set borr1.lastName):
+  Require purchase price for purchase loans | loan1 | Open
+  Require property address for purchase loans | loan1 | Open
+  Require address for borrower | borr1 | Open
+
+After action 8 (set borr2.firstName):
+  Require purchase price for purchase loans | loan1 | Open
+  Require property address for purchase loans | loan1 | Open
+  Require address for borrower | borr1 | Open
+
+After action 9 (set borr2.lastName):
+  Require purchase price for purchase loans | loan1 | Open
+  Require property address for purchase loans | loan1 | Open
+  Require address for borrower | borr1 | Open
+  Require address for borrower | borr2 | Open
+
+After action 10 (clear borr2.firstName):
+  Require purchase price for purchase loans | loan1 | Open
+  Require property address for purchase loans | loan1 | Open
+  Require address for borrower | borr1 | Open
+  Require address for borrower | borr2 | Cancelled
+
+After action 11 (set loan1.purchasePrice):
+  Require purchase price for purchase loans | loan1 | Completed
+  Require property address for purchase loans | loan1 | Open
+  Require address for borrower | borr1 | Open
+  Require address for borrower | borr2 | Cancelled
+
+After action 12 (set borr2.firstName):
+  Require purchase price for purchase loans | loan1 | Completed
+  Require property address for purchase loans | loan1 | Open
+  Require address for borrower | borr1 | Open
+  Require address for borrower | borr2 | Open
+
+After action 13 (set borr2.address):
+  Require purchase price for purchase loans | loan1 | Completed
+  Require property address for purchase loans | loan1 | Open
+  Require address for borrower | borr1 | Open
+  Require address for borrower | borr2 | Completed
+
+After action 14 (set loan1.propertyAddress):
+  Require purchase price for purchase loans | loan1 | Completed
+  Require property address for purchase loans | loan1 | Completed
+  Require address for borrower | borr1 | Open
+  Require address for borrower | borr2 | Completed

@@ -1,0 +1,64 @@
+[
+    {
+        "name": "Require purchase price for purchase loans",
+        "entity": "Loan",
+        "triggerConditions": [
+            {
+                "field": "loanAmount",
+                "comparator": "exists"
+            },
+            {
+                "field": "loanType",
+                "comparator": "equals",
+                "value": "Purchase"
+            }
+        ],
+        "completionConditions": [
+            {
+                "field": "purchasePrice",
+                "comparator": "exists"
+            }
+        ]
+    },
+    {
+        "name": "Require property address for purchase loans",
+        "entity": "Loan",
+        "triggerConditions": [
+            {
+                "field": "loanAmount",
+                "comparator": "exists"
+            },
+            {
+                "field": "loanType",
+                "comparator": "equals",
+                "value": "Purchase"
+            }
+        ],
+        "completionConditions": [
+            {
+                "field": "propertyAddress",
+                "comparator": "exists"
+            }
+        ]
+    },
+    {
+        "name": "Require address for borrower",
+        "entity": "Borrower",
+        "triggerConditions": [
+            {
+                "field": "firstName",
+                "comparator": "exists"
+            },
+            {
+                "field": "lastName",
+                "comparator": "exists"
+            }
+        ],
+        "completionConditions": [
+            {
+                "field": "address",
+                "comparator": "exists"
+            }
+        ]
+    }
+]

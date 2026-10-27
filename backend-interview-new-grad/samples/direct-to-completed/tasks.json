@@ -1,0 +1,19 @@
+[
+  {
+    "name": "Confirm purchase loan type",
+    "entity": "Loan",
+    "triggerConditions": [
+      {
+        "field": "loanType",
+        "comparator": "exists"
+      }
+    ],
+    "completionConditions": [
+      {
+        "field": "loanType",
+        "comparator": "equals",
+        "value": "Purchase"
+      }
+    ]
+  }
+]

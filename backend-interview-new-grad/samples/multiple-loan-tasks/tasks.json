@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Require purchase price for purchase loans",
+    "entity": "Loan",
+    "triggerConditions": [
+      {
+        "field": "loanAmount",
+        "comparator": "exists"
+      },
+      {
+        "field": "loanType",
+        "comparator": "equals",
+        "value": "Purchase"
+      }
+    ],
+    "completionConditions": [
+      {
+        "field": "purchasePrice",
+        "comparator": "exists"
+      }
+    ]
+  },
+  {
+    "name": "Require property address for purchase loans",
+    "entity": "Loan",
+    "triggerConditions": [
+      {
+        "field": "loanAmount",
+        "comparator": "exists"
+      },
+      {
+        "field": "loanType",
+        "comparator": "equals",
+        "value": "Purchase"
+      }
+    ],
+    "completionConditions": [
+      {
+        "field": "propertyAddress",
+        "comparator": "exists"
+      }
+    ]
+  }
+]
