@@ -1,0 +1,11 @@
+After action 1 (createLoan loan1):
+  (no tasks)
+
+After action 2 (set loan1.loanAmount):
+  (no tasks)
+
+After action 3 (set loan1.loanType):
+  Require purchase price for purchase loans | loan1 | Open
+
+After action 4 (set loan1.purchasePrice):
+  Require purchase price for purchase loans | loan1 | Completed

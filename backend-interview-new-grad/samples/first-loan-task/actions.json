@@ -1,0 +1,24 @@
+[
+  {
+    "action": "createLoan",
+    "loanIdentifier": "loan1"
+  },
+  {
+    "action": "setLoanField",
+    "loanIdentifier": "loan1",
+    "field": "loanAmount",
+    "value": 100000
+  },
+  {
+    "action": "setLoanField",
+    "loanIdentifier": "loan1",
+    "field": "loanType",
+    "value": "Purchase"
+  },
+  {
+    "action": "setLoanField",
+    "loanIdentifier": "loan1",
+    "field": "purchasePrice",
+    "value": 500000
+  }
+]

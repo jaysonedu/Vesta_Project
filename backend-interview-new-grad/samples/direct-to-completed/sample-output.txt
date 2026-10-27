@@ -1,0 +1,5 @@
+After action 1 (createLoan loan1):
+  (no tasks)
+
+After action 2 (set loan1.loanType):
+  Confirm purchase loan type | loan1 | Completed
